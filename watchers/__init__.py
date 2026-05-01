@@ -1,0 +1,7 @@
+"""
+Watchers package - Perception layer for the AI Employee.
+"""
+from .base_watcher import BaseWatcher
+from .filesystem_watcher import FileSystemWatcher
+
+__all__ = ['BaseWatcher', 'FileSystemWatcher']
